@@ -5,6 +5,11 @@ This project explores a simulated retail sales database to uncover insights abou
 It was designed to strengthen intermediate to advanced SQL skills, including joins, subqueries, aggregations, and window functions.  
 The analysis answers key business questions such as “Which cities generate the most orders?” and “What are the top performing products and categories?”
 
+## Tools Used:
+- PostgreSQL (Data storage & querying)
+- SQL (Analysis & logic building)
+- Power BI (Visualization & storytelling)
+
 ---
 
 ##  Database Schema
@@ -36,6 +41,32 @@ Relationships:
 | 7 | Latest Order per Customer          | What is each customer’s most recent order date?                   | Subquery with MAX(order_date) per customer; (optionally) LEFT JOIN to include zero-order customers                                   |
 | 8 | Average Order Value per Customer   | What is each customer’s average order value (AOV)?                | Orderlevel totals: SUM(price * quantity) per order → avg per customer; two-stage aggregation; ROUND()                              |
 | 9 | Top Product per City (Most Orders) | For each city, which product appears in the most distinct orders? | Aggregate COUNT(DISTINCT order_id) by (city, product); window rank (ROW_NUMBER / PARTITION BY) winners 
+
+
+
+##  Power BI Dashboard
+  Executive Summary page with:
+- KPIs: Total Revenue and Average Customer Basket
+- Charts: Orders per City (Column), Revenue by Category (Bar), Top 3 Products (Bar)
+- Table: Top Product per City (by orders)
+
+[Dashboard Preview](screenshots/dashboard.png)
+
+--- 
+
+##  Key Learnings
+- Translating business questions to SQL logic
+- Building complex aggregations and subqueries
+- Using window functions for ranking
+- Creating clean, effective Power BI visuals
+- Combining SQL + BI to tell a cohesive analytical story
+
+---
+
+##  Author
+Maysarah Aljamal
+[LinkedIn](https://www.linkedin.com/in/maysarah-aljamal-97a842323/) • [GitHub](https://github.com/lachmula-cmd)
+
 
 
 
