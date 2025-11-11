@@ -1,0 +1,11 @@
+id,name,category,supplier_id,unit_price
+1,Organic Oats,Cereals,1,2.5
+2,Almond Milk,Dairy,1,1.8
+3,Sourdough Bread,Bakery,2,3.2
+4,Olive Oil,Pantry,3,6.5
+5,Pasta Fusilli,Pantry,3,1.2
+6,Greek Yogurt,Dairy,2,0.9
+7,Granola Bar,Snacks,1,0.65
+8,Dark Chocolate,Snacks,2,1.1
+9,Tomato Sauce,Pantry,3,1.4
+10,Cheddar Cheese,Dairy,1,2.3
